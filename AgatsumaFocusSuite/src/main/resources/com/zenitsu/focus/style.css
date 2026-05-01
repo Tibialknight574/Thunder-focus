@@ -1,0 +1,478 @@
+
+
+/* ── Base / Root ─────────────────────────────────────────── */
+.root {
+    -fx-font-family: 'Inter', 'Segoe UI', sans-serif;
+    -fx-background-image: url('zenitsu_bg.jpg');
+    -fx-background-size: cover;
+    -fx-background-position: center center;
+    -fx-background-repeat: no-repeat;
+}
+
+/* ── Theme Variants ──────────────────────────────────────── */
+.theme-zenitsu {
+    /* Default — gold/yellow palette */
+}
+
+.theme-sleepy {
+    -fx-background-color: linear-gradient(to bottom, #1a1030, #2d1b4e, #1a1030);
+}
+
+.theme-thunder-god {
+    -fx-background-color: linear-gradient(to bottom, #0a0a1a, #0d1b2a, #0a0a1a);
+}
+
+/* ── Dark Mode Override ──────────────────────────────────── */
+.dark-mode {
+    -fx-background-color: #0a0a0a;
+    -fx-background-image: none;
+}
+
+.dark-mode .title-label {
+    -fx-text-fill: #b0b0b0;
+}
+
+.dark-mode .timer-label {
+    -fx-text-fill: #888888;
+    -fx-effect: none;
+}
+
+/* ── Timer Controls ──────────────────────────────────────── */
+.timer-control-btn {
+    -fx-background-color: transparent;
+    -fx-text-fill: #FFD700;
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-padding: 0 10;
+    -fx-cursor: hand;
+    -fx-border-color: rgba(255, 215, 0, 0.4);
+    -fx-border-radius: 50;
+    -fx-border-width: 2;
+}
+
+.timer-control-btn:hover {
+    -fx-background-color: rgba(255, 215, 0, 0.2);
+}
+
+.haori-pattern {
+    -fx-opacity: 0;
+}
+
+/* ── Title & Timer ───────────────────────────────────────── */
+.title-label {
+    -fx-text-fill: #FFD700;
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+}
+
+.timer-label {
+    -fx-text-fill: #FFD700;
+    -fx-font-size: 84px;
+    -fx-font-weight: bold;
+    -fx-effect: dropshadow(gaussian, rgba(255, 215, 0, 0.4), 20, 0.5, 0, 0);
+}
+
+/* ── Task List ───────────────────────────────────────────── */
+.task-list {
+    -fx-background-color: rgba(255, 255, 255, 0.05);
+    -fx-background-radius: 10;
+    -fx-padding: 10;
+    -fx-border-color: rgba(255, 215, 0, 0.1);
+    -fx-border-width: 1;
+}
+
+.task-item {
+    -fx-background-color: rgba(40, 40, 40, 0.9);
+    -fx-background-radius: 8;
+    -fx-padding: 8;
+}
+
+.task-item .label {
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+.task-slain {
+    -fx-text-fill: #808080 !important;
+    -fx-strikethrough: true;
+    -fx-opacity: 0.6;
+}
+
+/* ── Buttons ─────────────────────────────────────────────── */
+.action-button-small {
+    -fx-background-color: #FFD700;
+    -fx-text-fill: #141414;
+    -fx-font-size: 14px;
+    -fx-padding: 5 15;
+    -fx-background-radius: 5;
+    -fx-cursor: hand;
+    -fx-font-weight: bold;
+}
+
+.text-field {
+    -fx-background-color: rgba(255, 255, 255, 0.1);
+    -fx-text-fill: white;
+    -fx-prompt-text-fill: #808080;
+    -fx-border-color: #FFD700;
+    -fx-border-width: 0 0 2 0;
+}
+
+.action-button {
+    -fx-background-color: #FFD700;
+    -fx-text-fill: #141414;
+    -fx-font-size: 16px;
+    -fx-padding: 10 30;
+    -fx-background-radius: 25;
+    -fx-cursor: hand;
+    -fx-font-weight: bold;
+}
+
+.action-button:hover {
+    -fx-background-color: #ffea00;
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+}
+
+.lightning-spark {
+    -fx-background-color: #FFFACD;
+    -fx-shape: "M 0 50 L 50 0 L 40 40 L 100 0 L 50 100 L 60 60 Z";
+}
+
+
+/* ═══════════════════════════════════════════════════════════
+   HAMBURGER MENU
+   ═══════════════════════════════════════════════════════════ */
+
+/* ── Hamburger Icon ──────────────────────────────────────── */
+.hamburger-icon {
+    -fx-background-color: rgba(20, 20, 20, 0.7);
+    -fx-background-radius: 12;
+    -fx-border-color: rgba(255, 215, 0, 0.3);
+    -fx-border-radius: 12;
+    -fx-border-width: 1.5;
+    -fx-cursor: hand;
+}
+
+.hamburger-icon:hover {
+    -fx-background-color: rgba(255, 215, 0, 0.15);
+    -fx-border-color: rgba(255, 215, 0, 0.7);
+}
+
+.hamburger-bar {
+    -fx-background-color: #FFD700;
+    -fx-background-radius: 2;
+}
+
+/* ── Dark Overlay ────────────────────────────────────────── */
+.menu-overlay {
+    -fx-background-color: rgba(0, 0, 0, 0.45);
+}
+
+/* ── Side Menu Panel ─────────────────────────────────────── */
+.side-menu {
+    -fx-background-color: linear-gradient(
+        from 0% 0% to 100% 100%,
+        rgba(18, 14, 28, 0.97),
+        rgba(30, 24, 10, 0.95) 40%,
+        rgba(18, 14, 28, 0.97) 70%,
+        rgba(40, 34, 10, 0.93)
+    );
+    -fx-border-color: rgba(255, 215, 0, 0.2);
+    -fx-border-width: 0 2 0 0;
+    -fx-effect: dropshadow(gaussian, rgba(255, 215, 0, 0.15), 30, 0, 5, 0);
+}
+
+/* Thunder pattern: subtle diagonal streaks via layered backgrounds */
+.side-menu .scroll-pane {
+    -fx-background-color: transparent;
+}
+
+.side-menu .scroll-pane > .viewport {
+    -fx-background-color: transparent;
+}
+
+.menu-scroll {
+    -fx-background-color: transparent;
+    -fx-background: transparent;
+}
+
+.menu-scroll > .viewport {
+    -fx-background-color: transparent;
+}
+
+.menu-scroll .scroll-bar:vertical {
+    -fx-background-color: transparent;
+    -fx-pref-width: 6;
+}
+
+.menu-scroll .scroll-bar:vertical .thumb {
+    -fx-background-color: rgba(255, 215, 0, 0.3);
+    -fx-background-radius: 3;
+}
+
+.menu-scroll .scroll-bar:vertical .track {
+    -fx-background-color: transparent;
+}
+
+.menu-scroll .scroll-bar:vertical .increment-button,
+.menu-scroll .scroll-bar:vertical .decrement-button {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+    -fx-pref-height: 0;
+}
+
+.menu-scroll .scroll-bar:vertical .increment-arrow,
+.menu-scroll .scroll-bar:vertical .decrement-arrow {
+    -fx-shape: "";
+    -fx-padding: 0;
+}
+
+/* ── Menu Header ─────────────────────────────────────────── */
+.menu-header {
+    -fx-text-fill: #FFD700;
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-padding: 20 16 12 16;
+    -fx-effect: dropshadow(gaussian, rgba(255, 215, 0, 0.35), 12, 0.4, 0, 0);
+}
+
+/* ── Menu Sections ───────────────────────────────────────── */
+.menu-section {
+    -fx-padding: 12 16;
+}
+
+.menu-section-title {
+    -fx-text-fill: rgba(255, 215, 0, 0.8);
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-padding: 0 0 4 0;
+}
+
+.menu-separator {
+    -fx-background-color: linear-gradient(
+        to right,
+        transparent,
+        rgba(255, 215, 0, 0.25),
+        rgba(255, 215, 0, 0.08),
+        transparent
+    );
+}
+
+/* ── Menu Items — Breathing / Hover Glow ─────────────────── */
+.menu-item-text {
+    -fx-text-fill: #d4c8a0;
+    -fx-font-size: 14px;
+}
+
+.menu-item-text:hover {
+    -fx-text-fill: #FFD700;
+    -fx-effect: dropshadow(gaussian, rgba(255, 215, 0, 0.5), 8, 0.3, 0, 0);
+}
+
+/* ── Radio Buttons (Theme Selector) ──────────────────────── */
+.menu-radio {
+    -fx-text-fill: #d4c8a0;
+    -fx-font-size: 14px;
+    -fx-padding: 6 0;
+    -fx-cursor: hand;
+}
+
+.menu-radio:hover {
+    -fx-text-fill: #FFD700;
+    -fx-effect: dropshadow(gaussian, rgba(255, 215, 0, 0.4), 6, 0.2, 0, 0);
+}
+
+.menu-radio:selected {
+    -fx-text-fill: #FFD700;
+}
+
+.menu-radio .radio {
+    -fx-background-color: rgba(255, 255, 255, 0.1);
+    -fx-border-color: rgba(255, 215, 0, 0.5);
+    -fx-border-radius: 50;
+    -fx-pref-width: 16;
+    -fx-pref-height: 16;
+}
+
+.menu-radio:selected .radio {
+    -fx-background-color: #FFD700;
+    -fx-border-color: #FFD700;
+}
+
+.menu-radio .dot {
+    -fx-background-color: #141414;
+    -fx-background-radius: 50;
+}
+
+/* ── Menu Action Button ──────────────────────────────────── */
+.menu-action-btn {
+    -fx-background-color: rgba(255, 215, 0, 0.15);
+    -fx-text-fill: #FFD700;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-padding: 8 16;
+    -fx-background-radius: 8;
+    -fx-border-color: rgba(255, 215, 0, 0.3);
+    -fx-border-radius: 8;
+    -fx-border-width: 1;
+    -fx-cursor: hand;
+}
+
+.menu-action-btn:hover {
+    -fx-background-color: rgba(255, 215, 0, 0.3);
+    -fx-border-color: rgba(255, 215, 0, 0.6);
+    -fx-effect: dropshadow(gaussian, rgba(255, 215, 0, 0.3), 8, 0.2, 0, 0);
+}
+
+/* ── Alarm List ──────────────────────────────────────────── */
+.alarm-list {
+    -fx-padding: 4 0;
+}
+
+.alarm-empty {
+    -fx-text-fill: rgba(255, 255, 255, 0.3);
+    -fx-font-style: italic;
+    -fx-font-size: 13px;
+    -fx-padding: 8 0;
+}
+
+.alarm-row {
+    -fx-background-color: rgba(255, 255, 255, 0.04);
+    -fx-background-radius: 8;
+    -fx-padding: 8 10;
+    -fx-border-color: rgba(255, 215, 0, 0.08);
+    -fx-border-radius: 8;
+    -fx-border-width: 1;
+}
+
+.alarm-row:hover {
+    -fx-background-color: rgba(255, 215, 0, 0.08);
+    -fx-border-color: rgba(255, 215, 0, 0.2);
+}
+
+.alarm-time {
+    -fx-text-fill: #FFD700;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+
+.alarm-name {
+    -fx-text-fill: rgba(255, 255, 255, 0.6);
+    -fx-font-size: 12px;
+}
+
+.alarm-btn {
+    -fx-background-color: transparent;
+    -fx-text-fill: rgba(255, 255, 255, 0.5);
+    -fx-font-size: 14px;
+    -fx-cursor: hand;
+    -fx-padding: 2 6;
+}
+
+.alarm-btn:hover {
+    -fx-text-fill: #FFD700;
+    -fx-effect: dropshadow(gaussian, rgba(255, 215, 0, 0.4), 6, 0.2, 0, 0);
+}
+
+/* ── Alarm row checkbox ──────────────────────────────────── */
+.alarm-row .check-box .box {
+    -fx-background-color: rgba(255, 255, 255, 0.1);
+    -fx-border-color: rgba(255, 215, 0, 0.4);
+    -fx-border-radius: 3;
+    -fx-pref-width: 18;
+    -fx-pref-height: 18;
+}
+
+.alarm-row .check-box:selected .box {
+    -fx-background-color: #FFD700;
+    -fx-border-color: #FFD700;
+}
+
+.alarm-row .check-box:selected .mark {
+    -fx-background-color: #141414;
+}
+
+/* ── About Section ───────────────────────────────────────── */
+.about-text {
+    -fx-text-fill: rgba(255, 255, 255, 0.55);
+    -fx-font-size: 12px;
+    -fx-line-spacing: 2;
+    -fx-padding: 4 0;
+}
+
+/* ── Alarm Dialog ────────────────────────────────────────── */
+.alarm-dialog {
+    -fx-background-color: #1a1a2e;
+}
+
+.alarm-dialog .label {
+    -fx-text-fill: #d4c8a0;
+    -fx-font-size: 13px;
+}
+
+.alarm-dialog .text-field {
+    -fx-background-color: rgba(255, 255, 255, 0.08);
+    -fx-text-fill: white;
+    -fx-border-color: rgba(255, 215, 0, 0.3);
+    -fx-border-width: 0 0 2 0;
+}
+
+.alarm-dialog .spinner {
+    -fx-background-color: rgba(255, 255, 255, 0.08);
+}
+
+.alarm-dialog .spinner .text-field {
+    -fx-background-color: transparent;
+    -fx-border-width: 0;
+}
+
+.alarm-dialog .combo-box {
+    -fx-background-color: rgba(255, 255, 255, 0.08);
+    -fx-text-fill: white;
+}
+
+.alarm-dialog .slider .track {
+    -fx-background-color: rgba(255, 215, 0, 0.2);
+}
+
+.alarm-dialog .slider .thumb {
+    -fx-background-color: #FFD700;
+}
+
+.preset-btn {
+    -fx-background-color: rgba(255, 215, 0, 0.12);
+    -fx-text-fill: #d4c8a0;
+    -fx-font-size: 11px;
+    -fx-padding: 4 10;
+    -fx-background-radius: 4;
+    -fx-cursor: hand;
+    -fx-border-color: rgba(255, 215, 0, 0.2);
+    -fx-border-radius: 4;
+    -fx-border-width: 1;
+}
+
+.preset-btn:hover {
+    -fx-background-color: rgba(255, 215, 0, 0.25);
+    -fx-text-fill: #FFD700;
+}
+
+/* ── Settings Checkbox ───────────────────────────────────── */
+.menu-section .check-box {
+    -fx-text-fill: #d4c8a0;
+}
+
+.menu-section .check-box .box {
+    -fx-background-color: rgba(255, 255, 255, 0.1);
+    -fx-border-color: rgba(255, 215, 0, 0.4);
+    -fx-border-radius: 3;
+}
+
+.menu-section .check-box:selected .box {
+    -fx-background-color: #FFD700;
+    -fx-border-color: #FFD700;
+}
+
+.menu-section .check-box:selected .mark {
+    -fx-background-color: #141414;
+}
